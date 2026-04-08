@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+body,
+ul, ol, li,
+h1, h2, h3, h4, h5, h6,
+p,
+a {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: sans-serif;
+    font-size: 20px;
+    background: #fff;
+    color: #222;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+header {
+    /* margin-bottom: 2rem; */
+    padding-bottom: 1rem;
+}
+.header-link {
+    color: #B22222;
+}
+.main-content {
+    border-top: 2px solid #B22222;
+    padding-top: 20px;
+}
+header h1 {
+    font-size: 1.75rem;
+    font-weight: bold;
+    margin: 0 0 1rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+header ul {
+    list-style: none;
+    list-style-type: none;
+}
+header a {
+    color: #222;
+    text-decoration: none;
+}
+header a:hover {
+    color: #FA8072;
+    text-decoration: underline;
+}
+main article {
+    background: #FA8072;
+    border: 1px solid #B22222;
+    border-radius: 2rem;
+    margin: 0.5rem 0;
+}
+main article h1,
+main article h2,
+main article h3,
+main article h4,
+main article h5,
+main article h6 {
+    color: #ffffff;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    padding: 0.5rem 2rem;
+}
+main article p,
+main article ul,
+main article ol {
+    color: #222;
+    font-size: 1rem;
+    line-height: 1.5;
+    padding: 0.5rem 2rem;
+}
+main article ul,
+main article ol {
+    /* list-style-type: none; */
+    padding-left: 3rem;
+}
+main article img {
+    display: block;
+    margin-top: 1rem;
+    width: 250px;
+    background: #fff;
+    border: 2px solid #e0c4bc;
+    border-radius: 2rem;
+    padding: 4px;
+    height: auto;
+}
+aside {
+    margin: 1.5rem 0 -1.5rem 0;
+    text-align: left;
+}
+aside a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: 2px solid #a93226;
+    background: #c0392b;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+aside a:hover {
+    background: #a93226;
+}
+footer {
+    padding-top: 1rem;
+    padding-bottom: 0.5rem;
+    border-top: 2px solid #B22222;
+}
+footer address {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #222;
+    margin-top: 1rem;
+}
+a {
+    text-decoration: none;
+}
+.aside-link:hover {
+    background: #FFFFFF;
+    color: #B22222;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>Calculator page</title>
+    <meta name="author" content="Плыкина, Таганкин">
+    <meta charset="UTF-8">
+</head>
+<body>
+    <section>
+        <form action="" method="get">
+            <fieldset>
+                <legend>Регистрация</legend>
+                    <label for="email">Почта</label>
+                    <input type="email" id="email" name="email" required placeholder="некоторая@почта.рф" autofocus>
+                    <br>
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required placeholder="123456" max="6">
+                    <br>
+                    Мужской<input type="radio" id="man" name="gender" value="man" checked></input>
+                    <input type="radio" id="woman" name="gender" value="woman">Женский</input>
+                    <br>
+                    <textarea id="about" name="about" placeholder="Добавьте пару слов о себе..." rows="10"></textarea></textarea>
+                    <br>
+                    <input type="checkbox" id="accept" name="accept" required>Я соглашаюсь принимать абсолютно всю рекламу</input>
+                    <br>
+                    <button type="submit" disabled>Зарегистрироваться</button>
+            </fieldset>
+        </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>Transform text page</title>
+    <meta name="author" content="Плыкина, Таганкин">
+    <meta charset="UTF-8">
+    <style>
+        html { font-size: 10px; font-family: Arial, Georgia, monospace;}
+        section { font-size: 2em;}
+        strong { font-size: 1.5em}
+        em { font-size: 2rem}
+        p {text-indent: 50px;}
+        h1, h2, h3, h4, h5, h6 {text-decoration: underline;}
+        h1 {font-family: monospace; font-style: oblique 30deg;}
+        h3 {font-weight: 900; font-family: Arial;}
+        h6 {letter-spacing: 5px; font-family: Georgia;}
+        h1::first-letter { font-size: 2em; color: white; background: black;}
+        h2::first-letter { font-size: 2em; color: white; background: black;}
+        h3::first-letter { font-size: 2em; color: white; background: black;}
+        h4::first-letter { font-size: 2em; color: white; background: black;}
+        h5::first-letter { font-size: 2em; color: white; background: black;}
+        h6::first-letter { font-size: 2em; color: white; background: black;}
+    </style>
+</head>
+<body>
+    <section>
+        <h2>Использование тегов для разметки текста</h3>
+        <p>Существует огромное количество тегов, используемых для разметки текста: h1, h2 и др., p, ul, ol, li, a, address, time, strong, em, br, b, i, span.</p>
+        <p>Часть из них служит для обособления содержимого (заголовки, абзацы, списки), наделения их акцентами (привлечения внимания, предупреждения) или указания дополнительной информации (время, источник). Браузеры обычно визуально выделяют содержимое таких тегов или используют их иначе (например, при поиске, переводе и пр.).</p>
+        <p>Иная часть по умолчанию игнорируется браузерами. Эти теги позволяют определить текст для последующей стилизации. Хотя существуют также устаревшие теги, которые не имеют свое семантическое значение. Но браузеры "по привычке" выделяют визуально текст, размеченный данными тегами.</p>
+        <h6>* Не ленитесь и исключайте из использования теги b, i и br, так как их можно заменить тегом span и CSS-стилизацией.</h6>
+    </section>
+
+    <section>
+        <h3>Использование тега strong</h3>
+        <p>Тег strong указывает на важность отмеченного текста. Он может использоваться для выделения предупреждений или части документа, которую пользователь должен увидеть раньше остального. Например:</p>
+        <p>Прежде чем продолжить, <strong>убедитесь, что вы надели защитные очки.</strong></p>
+        <p><strong>Важно:</strong> прежде чем продолжить, убедитесь, что вы добавили много масла.</p>
+    </section>
+
+    <section>
+        <h3>Использование тега em</h3>
+        <p>Тег em определяет текст, на который сделан особый акцент, меняющий смысл предложения. Также этот тег часто используется для указания неявного или явного контраста. Например:</p>
+        <p>В HTML 5, что ранее называлось контентом <em>уровня блока</em> теперь называется контентом <em>потока.</em></p>
+        <p>Просто <em>сделай</em> это.</p>
+    </section>
+</body>
+</html>
